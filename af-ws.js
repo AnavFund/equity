@@ -170,7 +170,7 @@ portalPage("portal-transactions", "Activity", () => {
 page("home", "Home", "home", () => {
   const st = S.settings, si = sinceInception(), g = growthSeries(), last = S.nav[S.nav.length - 1];
   return `<section class="wshero"><div class="wrap">
-    <div class="wshero-t"><h1>A real fund, run by young investors.</h1>
+    <div class="wshero-t"><h1>Invest In The Fastest Growing North American Companies</h1>
       <p class="lead">${capTxt()}. One per investor. Invitation only.</p>
       <div class="act">${applyBtn("btn pri lg")}<a class="btn lg" href="#fund">The fund</a></div></div>
     <div class="fundcard" aria-label="Fund summary">
